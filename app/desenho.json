@@ -1,0 +1,11 @@
+{
+    "id": 1,
+    "name": "Digimon",
+    "characters": [
+        "https://digi-api.com/api/v1/digimon/1",
+        "https://digi-api.com/api/v1/digimon/2",
+        "https://digi-api.com/api/v1/digimon/3",
+        "https://digi-api.com/api/v1/digimon/4",
+        "https://digi-api.com/api/v1/digimon/5"
+    ]
+    }
